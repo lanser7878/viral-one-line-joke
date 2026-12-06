@@ -11,8 +11,9 @@ in pairs and ranks them by win rate.
 import os
 
 LINE = (
-    "I asked an AI to write my autobiography, and it produced 400 "
-    "pages about a man who asks an AI to write his autobiography."
+    "I asked an AI to write my autobiography and got 400 pages about "
+    "a man who asks an AI to write his autobiography — the sequel "
+    "writes itself."
 )
 
 
